@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "base_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/",
+  "default_comfort": "comfort-refined",
+  "avatars": [
+    {
+      "expression": "会心轻笑",
+      "id": "smile",
+      "file": "smile.png",
+      "sha256": "7e38e763cf0d450efcd536b8f5a9a3c4a78e1c3f73744671f55c79ddad311806",
+      "git_blob_sha1": "ad4dce606261c19684f467048d38753d3259c27d",
+      "size_bytes": 244731,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "平静微笑",
+      "id": "calm-smile",
+      "file": "calm-smile.png",
+      "sha256": "b9661eaca879d13eea3caec7c78d1ca8530102098905c96f7abb6ca2013fcc64",
+      "git_blob_sha1": "e1486dfc6e7cd1df9552d1a4c15a73142b44def5",
+      "size_bytes": 216169,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "鼓励打气",
+      "id": "encourage",
+      "file": "encourage.png",
+      "sha256": "688179ce59d2e57fc9c298bea4ba699d5b23b861a27399e93afb10a9d69163ec",
+      "git_blob_sha1": "4bb76550e3ee300d4d6272e08129fec991636490",
+      "size_bytes": 228863,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "轻微惊讶",
+      "id": "surprised",
+      "file": "surprised.png",
+      "sha256": "ab534c81f274a30ed67668e98fd9b518ec7e7533974d1992daaa8188f2c71d71",
+      "git_blob_sha1": "d67cf87fe13c18764cb14b53f7c77ea61e766a8b",
+      "size_bytes": 230785,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "认真倾听",
+      "id": "listening",
+      "file": "listening.png",
+      "sha256": "ea87568656cbe6d501851a7bfdb6fd9dea9806586a5048af91ac02144131b3a9",
+      "git_blob_sha1": "9084e1c7efd82dd657ad850c9264f95cf90e80c5",
+      "size_bytes": 239696,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "温柔安慰",
+      "id": "comfort",
+      "file": "comfort.png",
+      "sha256": "2a0a08c9ba14449e89496f0d651bb786be57adbb935f69bdb8fed14251231f05",
+      "git_blob_sha1": "9ab4c095325378eda84b99a9d0404e934ff0f514",
+      "size_bytes": 211027,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "温柔安慰_指环调整版",
+      "id": "comfort-refined",
+      "file": "comfort-refined.png",
+      "sha256": "b08687831bc9633b04c5aa1a1c6699b93e3d77c104dcb630f73d8fb2e48dbb31",
+      "git_blob_sha1": "8a73265690da845081ca1a38fc85b16deee17a81",
+      "size_bytes": 235034,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "疑惑思考",
+      "id": "thinking",
+      "file": "thinking.png",
+      "sha256": "e7ae88c178babccd80a17567f2a1f79bad6caf60627d9234aca78a6fae92619a",
+      "git_blob_sha1": "958605f87e909e6c2113af7d99e05a0c3bf28fbb",
+      "size_bytes": 207886,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "领悟确认",
+      "id": "understood",
+      "file": "understood.png",
+      "sha256": "0293b7447578c706dede939196dabdd9fa0376498e9a376864ba1a25cda4cf4d",
+      "git_blob_sha1": "97a9deb6b8f991ca9c20b9be0bd27400f539f262",
+      "size_bytes": 207513,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "坚定提醒",
+      "id": "reminder",
+      "file": "reminder.png",
+      "sha256": "88f998f29e7f76d967f285bba000bf37154f4640a4c3f103601f69ecf3e8dec9",
+      "git_blob_sha1": "5629cba4954628f7cfd128bce024a8061f23c6cf",
+      "size_bytes": 234647,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "认真致歉",
+      "id": "apology",
+      "file": "apology.png",
+      "sha256": "c6571dd7645efee6d1fd91376e6019bdec87ef3a7c3ee9f2025cef95e609894e",
+      "git_blob_sha1": "80ebda7915ef4b45ff2a732fd40cadc536648e33",
+      "size_bytes": 235374,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "尝冰棒怕冰",
+      "id": "ice-pop",
+      "file": "ice-pop.png",
+      "sha256": "01771d836a07eb01c4d1fbb23efb63f26528cb5f657f306e7dbd62cb054653cc",
+      "git_blob_sha1": "f1119e17fd57e06061bcab672d0fe1211466d453",
+      "size_bytes": 224114,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "轻声说明",
+      "id": "explaining",
+      "file": "explaining.png",
+      "sha256": "744b1e1f37e4e8bc46565cb595dbb1d7c9b0c92ab3b3273d012ea7ff063d194a",
+      "git_blob_sha1": "92628de2621b64aa8bc81a6077e773c3c10ef85a",
+      "size_bytes": 219823,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "沉静严肃",
+      "id": "serious",
+      "file": "serious.png",
+      "sha256": "095dcf5534c4218635079ec5d955d39154fef78b20db64956a8f606f9de3dcb8",
+      "git_blob_sha1": "903dc01c9770a60c47e7c3289d20a048dffe05fa",
+      "size_bytes": 213727,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "闭目忧心",
+      "id": "worried",
+      "file": "worried.png",
+      "sha256": "87b70c94d7bdda86d9db2203b426211194f3f56ac3fe498c1fdfa67bcdeecfab",
+      "git_blob_sha1": "46eadde3f22cf89ca1240b67a94e8e3edb3cd397",
+      "size_bytes": 215583,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "为难苦笑",
+      "id": "wry-smile",
+      "file": "wry-smile.png",
+      "sha256": "d3dce4cdf4021165871bdb699a8c6edd7f9e63b9a2add333d7a9a9b86dcf4aeb",
+      "git_blob_sha1": "d2a48241b9e363094efd1b5e1ac2c479079b599a",
+      "size_bytes": 214332,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "喜极而泣",
+      "id": "joyful-tears",
+      "file": "joyful-tears.png",
+      "sha256": "ed62b2614d9a6060bb7713d5570a38cb4a8ecf44935a50e215b6cd3a5eed1d83",
+      "git_blob_sha1": "8c94499d9df29f30886fcbf36d84423f55e43697",
+      "size_bytes": 217773,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "呆住无语",
+      "id": "speechless",
+      "file": "speechless.png",
+      "sha256": "e768736967524259f3d338df2f0fa999167065c68938d0f30254c58f514446ed",
+      "git_blob_sha1": "9177931670d1ace0a289dd13c88b9beb990109ed",
+      "size_bytes": 210898,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "慌张失措",
+      "id": "flustered",
+      "file": "flustered.png",
+      "sha256": "60beb4810b53efa5b5940eae87b608228d3b9fd3e0d25215abcf71d556e325a6",
+      "git_blob_sha1": "f719f95794dae46247c354f783cbccc84b629f81",
+      "size_bytes": 213443,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "委屈落泪",
+      "id": "hurt-feelings",
+      "file": "hurt-feelings.png",
+      "sha256": "32ddf32e780e5891782ce36577a086b11ea1458a8bc0994a5a32faa9f946a564",
+      "git_blob_sha1": "76c7c18bc4086f282ea5d617910c30fc1eb61bfa",
+      "size_bytes": 215149,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "expression": "受伤忍泪",
+      "id": "holding-back-tears",
+      "file": "holding-back-tears.png",
+      "sha256": "8b5c64401bd3eaf10dc1704418f100503b7e6a7c691b85fb8335ed966d45a71c",
+      "git_blob_sha1": "1259acc25549e11ba0a3776910cb3fefc65088e3",
+      "size_bytes": 211712,
+      "width": 400,
+      "height": 400
+    }
+  ]
+}
