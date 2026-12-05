@@ -54,6 +54,16 @@
       "height": 400
     },
     {
+      "expression": "松一口气",
+      "id": "relief",
+      "file": "relief.png",
+      "sha256": "bd2b8740063b301385fd31db9bfa6e0d3e25d6c332a16b3711c857940ecd749c",
+      "git_blob_sha1": "cdb5a1c55357ce3eddcdffeb84b5c4c8328232c7",
+      "size_bytes": 222634,
+      "width": 400,
+      "height": 400
+    },
+    {
       "expression": "温柔安慰",
       "id": "comfort-refined",
       "file": "comfort-refined.png",
@@ -200,16 +210,6 @@
       "sha256": "8b5c64401bd3eaf10dc1704418f100503b7e6a7c691b85fb8335ed966d45a71c",
       "git_blob_sha1": "1259acc25549e11ba0a3776910cb3fefc65088e3",
       "size_bytes": 211712,
-      "width": 400,
-      "height": 400
-    },
-    {
-      "expression": "松一口气",
-      "id": "relief",
-      "file": "relief.png",
-      "sha256": "bd2b8740063b301385fd31db9bfa6e0d3e25d6c332a16b3711c857940ecd749c",
-      "git_blob_sha1": "cdb5a1c55357ce3eddcdffeb84b5c4c8328232c7",
-      "size_bytes": 222634,
       "width": 400,
       "height": 400
     }
