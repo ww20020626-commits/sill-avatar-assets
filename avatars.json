@@ -55,16 +55,6 @@
     },
     {
       "expression": "温柔安慰",
-      "id": "comfort",
-      "file": "comfort.png",
-      "sha256": "2a0a08c9ba14449e89496f0d651bb786be57adbb935f69bdb8fed14251231f05",
-      "git_blob_sha1": "9ab4c095325378eda84b99a9d0404e934ff0f514",
-      "size_bytes": 211027,
-      "width": 400,
-      "height": 400
-    },
-    {
-      "expression": "温柔安慰_指环调整版",
       "id": "comfort-refined",
       "file": "comfort-refined.png",
       "sha256": "b08687831bc9633b04c5aa1a1c6699b93e3d77c104dcb630f73d8fb2e48dbb31",
@@ -213,5 +203,8 @@
       "width": 400,
       "height": 400
     }
-  ]
+  ],
+  "legacy_file_aliases": {
+    "comfort.png": "comfort-refined.png"
+  }
 }
