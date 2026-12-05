@@ -202,6 +202,16 @@
       "size_bytes": 211712,
       "width": 400,
       "height": 400
+    },
+    {
+      "expression": "松一口气",
+      "id": "relief",
+      "file": "relief.png",
+      "sha256": "bd2b8740063b301385fd31db9bfa6e0d3e25d6c332a16b3711c857940ecd749c",
+      "git_blob_sha1": "cdb5a1c55357ce3eddcdffeb84b5c4c8328232c7",
+      "size_bytes": 222634,
+      "width": 400,
+      "height": 400
     }
   ],
   "legacy_file_aliases": {
