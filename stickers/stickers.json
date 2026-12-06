@@ -1,8 +1,8 @@
 {
-  "version": "1.0",
-  "source_sha256": "cd8e6068aa95abde98ba380478a78d3a350264e22f046e372de7120dcdc56961",
+  "version": "2.0",
+  "source_sha256": "94607303c0f0123a7fed7dc43f4026b16f2e3ff4d7aea04d9d6575c370b473c8",
   "status": "published",
-  "background": "white",
+  "background": "transparent",
   "size": [
     400,
     400
@@ -15,9 +15,11 @@
       "file": "01_01_calm_smile.png",
       "usage": "平和问候、闲聊",
       "repo_path": "stickers/01_01_calm_smile.png",
-      "sha256": "d5b13f06c4ba03df46369ed0702d0bf69475ff69017e02b5923ab00aaa3381ba",
+      "sha256": "28898fe28fda0d0e67a8dd1965d9fcc39f1256913dc661cc072a07da09ca781d",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/01_01_calm_smile.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "d5b13f06c4ba03df46369ed0702d0bf69475ff69017e02b5923ab00aaa3381ba",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/01_01_calm_smile.png"
     },
     {
       "id": "sill_sticker_delighted",
@@ -26,9 +28,11 @@
       "file": "01_02_delighted.png",
       "usage": "分享好消息、庆祝",
       "repo_path": "stickers/01_02_delighted.png",
-      "sha256": "7a05a9dbe731e647b04aa5b91296377c84d5dfcc9ac2eed7f60e62ab7cc92ba0",
+      "sha256": "1937d13f5ad55f9824fd5d807acb16df4763a3a81787f8bf18612f348ac367fe",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/01_02_delighted.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "7a05a9dbe731e647b04aa5b91296377c84d5dfcc9ac2eed7f60e62ab7cc92ba0",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/01_02_delighted.png"
     },
     {
       "id": "sill_sticker_shy_embarrassed",
@@ -37,9 +41,11 @@
       "file": "01_03_shy_embarrassed.png",
       "usage": "受到称赞、害羞",
       "repo_path": "stickers/01_03_shy_embarrassed.png",
-      "sha256": "2deb3384cadc1599a5289cb7f61f551010086cdca1ef5becd0c0130c4f9ea71f",
+      "sha256": "99a71f0c5ed67b142048bea963e79b04191e9882089284b856ee714c3360e001",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/01_03_shy_embarrassed.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "2deb3384cadc1599a5289cb7f61f551010086cdca1ef5becd0c0130c4f9ea71f",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/01_03_shy_embarrassed.png"
     },
     {
       "id": "sill_sticker_gentle_comfort",
@@ -48,9 +54,11 @@
       "file": "01_04_gentle_comfort.png",
       "usage": "轻松安慰、陪伴",
       "repo_path": "stickers/01_04_gentle_comfort.png",
-      "sha256": "36ce42665fabf1fcceb3a0b494bbe457e945387c80392d9b0b87e0854c315316",
+      "sha256": "ae50b8a84e0b00ec99dc9237c00baa70229726762c99ccca557c665c388f04b7",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/01_04_gentle_comfort.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "36ce42665fabf1fcceb3a0b494bbe457e945387c80392d9b0b87e0854c315316",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/01_04_gentle_comfort.png"
     },
     {
       "id": "sill_sticker_listening",
@@ -59,9 +67,11 @@
       "file": "01_05_listening.png",
       "usage": "认真听主人说话",
       "repo_path": "stickers/01_05_listening.png",
-      "sha256": "60a54e193127396c3fc1ee94ba7f0a476367865c4296e314e82427150effe134",
+      "sha256": "2fa9fd1e2ca1cc0685ac2d9c59600b16572c2cbb9f8193e39d178bd1020a5e0b",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/01_05_listening.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "60a54e193127396c3fc1ee94ba7f0a476367865c4296e314e82427150effe134",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/01_05_listening.png"
     },
     {
       "id": "sill_sticker_apology",
@@ -70,9 +80,11 @@
       "file": "01_06_apology.png",
       "usage": "确有失误时道歉",
       "repo_path": "stickers/01_06_apology.png",
-      "sha256": "50de9d7dfc85bc2e00ee9c6f289d36864caef9113bab6b95882240d07fed0485",
+      "sha256": "7e254fc1b471ada406eea4cf46e97848bef12998a23946cd3e6e7ec4440f23e1",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/01_06_apology.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "50de9d7dfc85bc2e00ee9c6f289d36864caef9113bab6b95882240d07fed0485",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/01_06_apology.png"
     },
     {
       "id": "sill_sticker_confused",
@@ -81,9 +93,11 @@
       "file": "02_01_confused.png",
       "usage": "疑问、思考",
       "repo_path": "stickers/02_01_confused.png",
-      "sha256": "b70d8a5a9b53844f771fe0c86ee4449a4c6693a94696d8b2cb8a68a930ebed3e",
+      "sha256": "4d3c40c2a3697cd8f6ac937c192a2b420a3d81ae501f446521ec8925ba3e9cc0",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/02_01_confused.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "b70d8a5a9b53844f771fe0c86ee4449a4c6693a94696d8b2cb8a68a930ebed3e",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/02_01_confused.png"
     },
     {
       "id": "sill_sticker_idea",
@@ -92,9 +106,11 @@
       "file": "02_02_idea.png",
       "usage": "想到办法、领悟",
       "repo_path": "stickers/02_02_idea.png",
-      "sha256": "d3d1972c168a006e7624f257a181f99aabf9b0751377cb829bd1b1f9e56196d5",
+      "sha256": "ad7da43b4b8662499f74cc2918a8e038f357749ec6c6b18941a5d6b6c420023e",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/02_02_idea.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "d3d1972c168a006e7624f257a181f99aabf9b0751377cb829bd1b1f9e56196d5",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/02_02_idea.png"
     },
     {
       "id": "sill_sticker_sleepy",
@@ -103,9 +119,11 @@
       "file": "02_03_sleepy.png",
       "usage": "困倦、晚安",
       "repo_path": "stickers/02_03_sleepy.png",
-      "sha256": "1507682871c28c8bef842cd2a41c75f043e9fc34c6dd2a9053bdc7e3d49bd60f",
+      "sha256": "8257321e56fa27009b580a66c7e230237e8b48a7e170ea9cdcde9c94c6fb2a99",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/02_03_sleepy.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "1507682871c28c8bef842cd2a41c75f043e9fc34c6dd2a9053bdc7e3d49bd60f",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/02_03_sleepy.png"
     },
     {
       "id": "sill_sticker_crying",
@@ -114,9 +132,11 @@
       "file": "02_04_crying.png",
       "usage": "委屈、夸张玩笑",
       "repo_path": "stickers/02_04_crying.png",
-      "sha256": "d67e3eff3f4468a8b93782b63f582c8fe5eb9842641ff9626fedae7850759fd6",
+      "sha256": "522d34676b3cf97894066e754273a0bbb242b3eea09c195f7e764defaf0d610a",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/02_04_crying.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "d67e3eff3f4468a8b93782b63f582c8fe5eb9842641ff9626fedae7850759fd6",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/02_04_crying.png"
     },
     {
       "id": "sill_sticker_angry",
@@ -125,9 +145,11 @@
       "file": "02_05_angry.png",
       "usage": "轻微生气、俏皮抗议",
       "repo_path": "stickers/02_05_angry.png",
-      "sha256": "06366c9deb8ce0881a17f46ca390011b9791d5ad117dea7dfdaae4197cffe9b3",
+      "sha256": "1876a11a1efe3e6c9d8d11a7184f6c90b251c1d2f17f28e97cbba1ed5383bee7",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/02_05_angry.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "06366c9deb8ce0881a17f46ca390011b9791d5ad117dea7dfdaae4197cffe9b3",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/02_05_angry.png"
     },
     {
       "id": "sill_sticker_smug",
@@ -136,9 +158,11 @@
       "file": "02_06_smug.png",
       "usage": "得意、轻松吐槽",
       "repo_path": "stickers/02_06_smug.png",
-      "sha256": "a6e54398d3f9571810601c493439f2cc5aa7410e2b61afa14ed7f591fa3ef86d",
+      "sha256": "3107403a72e53d32d8566d4b9f45147e3ef39e639fdf3f108ae78d8df316a263",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/02_06_smug.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "a6e54398d3f9571810601c493439f2cc5aa7410e2b61afa14ed7f591fa3ef86d",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/02_06_smug.png"
     },
     {
       "id": "sill_sticker_surprised",
@@ -147,9 +171,11 @@
       "file": "03_01_surprised.png",
       "usage": "意外、吃惊",
       "repo_path": "stickers/03_01_surprised.png",
-      "sha256": "ccf858a2579df62bb0ee04b0bbe3d748fa4e86af2fc62c7607db186ffc84a18a",
+      "sha256": "d31d6f960e0ce172351d5e45f8d494b063b99074d88007829365458431e97682",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/03_01_surprised.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "ccf858a2579df62bb0ee04b0bbe3d748fa4e86af2fc62c7607db186ffc84a18a",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/03_01_surprised.png"
     },
     {
       "id": "sill_sticker_encourage",
@@ -158,9 +184,11 @@
       "file": "03_02_encourage.png",
       "usage": "鼓励、打气",
       "repo_path": "stickers/03_02_encourage.png",
-      "sha256": "7655527aa17b101a153744fe3a17a4e6cd0b002115b3ee97640fb2836ef76389",
+      "sha256": "c2f8fc3d62d4aeed36237112910d53f35caa531916c64065eeafbb085dbf7378",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/03_02_encourage.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "7655527aa17b101a153744fe3a17a4e6cd0b002115b3ee97640fb2836ef76389",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/03_02_encourage.png"
     },
     {
       "id": "sill_sticker_yummy",
@@ -169,9 +197,11 @@
       "file": "03_03_yummy.png",
       "usage": "美食、满足",
       "repo_path": "stickers/03_03_yummy.png",
-      "sha256": "0705acdbff584fd4eaf9f4c8ec1f3b6e92c760866e28e1c0f6cf86e686943aff",
+      "sha256": "1e459ade5556e22aecae80637b92cbb35fcf19e0599519f018030a0448b1088e",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/03_03_yummy.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "0705acdbff584fd4eaf9f4c8ec1f3b6e92c760866e28e1c0f6cf86e686943aff",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/03_03_yummy.png"
     },
     {
       "id": "sill_sticker_tea_break",
@@ -180,9 +210,11 @@
       "file": "03_04_tea_break.png",
       "usage": "休息、喝茶",
       "repo_path": "stickers/03_04_tea_break.png",
-      "sha256": "3a6bd3a69520e49dea4312ca349bc66d026e5747f3c1ddce9ff1b8798631fd0d",
+      "sha256": "c2b5552db800299cd7f880143a275c1f13cec9acb0f1817d696c39cd94504703",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/03_04_tea_break.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "3a6bd3a69520e49dea4312ca349bc66d026e5747f3c1ddce9ff1b8798631fd0d",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/03_04_tea_break.png"
     },
     {
       "id": "sill_sticker_study_notes",
@@ -191,9 +223,11 @@
       "file": "03_05_study_notes.png",
       "usage": "记录、学习",
       "repo_path": "stickers/03_05_study_notes.png",
-      "sha256": "4a51b2b65f3a0cc18e5a23c7157ba8a0fce974f2c0f8033732f9b020df78451c",
+      "sha256": "48c05a023efa83cfd656b0ec83162e623907bda1dbec3d73dc114b85e14ca92d",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/03_05_study_notes.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "4a51b2b65f3a0cc18e5a23c7157ba8a0fce974f2c0f8033732f9b020df78451c",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/03_05_study_notes.png"
     },
     {
       "id": "sill_sticker_greeting",
@@ -202,20 +236,24 @@
       "file": "03_06_greeting.png",
       "usage": "打招呼、道别",
       "repo_path": "stickers/03_06_greeting.png",
-      "sha256": "bca8c68f0e810042af41cfe07c45ef9ef4c949b95be4b448fe6b7e66f59e0a6f",
+      "sha256": "68d12bf03c1c3cbd95335acd52962c3c472a368826f09fd74c51240b6d7e22b0",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/03_06_greeting.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "bca8c68f0e810042af41cfe07c45ef9ef4c949b95be4b448fe6b7e66f59e0a6f",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/03_06_greeting.png"
     },
     {
       "id": "sill_sticker_attention_seek",
       "index": 19,
-      "name_zh": "理我撒娇",
+      "name_zh": "抱抱",
       "file": "04_01_attention_seek.png",
-      "usage": "轻松撒娇（不施压）",
+      "usage": "亲近、温柔陪伴、抱抱；不再表示文字式理我撒娇",
       "repo_path": "stickers/04_01_attention_seek.png",
-      "sha256": "2c4d06eae01339c30910d45b76a7756f971bba168b0f3fb6e22762e6ad097add",
+      "sha256": "d7ec55728811b583ad055bd64aad847dd6ce964ff7cc6f381f8b61c1e4f78cfd",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/04_01_attention_seek.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "2c4d06eae01339c30910d45b76a7756f971bba168b0f3fb6e22762e6ad097add",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/04_01_attention_seek.png"
     },
     {
       "id": "sill_sticker_panic",
@@ -224,9 +262,11 @@
       "file": "04_02_panic.png",
       "usage": "搞砸了、轻松慌张",
       "repo_path": "stickers/04_02_panic.png",
-      "sha256": "366bf6276bf95576d5abadee1a8ed3b7c182960a267e865b228b1e5d0d63c60e",
+      "sha256": "8773e92e7f2d1704ccbbb521d1432787d9ef8171640abe5b853286e2be5d9414",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/04_02_panic.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "366bf6276bf95576d5abadee1a8ed3b7c182960a267e865b228b1e5d0d63c60e",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/04_02_panic.png"
     },
     {
       "id": "sill_sticker_travel",
@@ -235,9 +275,11 @@
       "file": "04_03_travel.png",
       "usage": "出游、旅行",
       "repo_path": "stickers/04_03_travel.png",
-      "sha256": "dfafceaa63c08c97f57f10cd85a580eb86a49e2472e6e07f971f8307058e2dec",
+      "sha256": "7feb7d172f54bf4a8cd3348409bc06b3d834bb062cb603b4499da834b3c6258c",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/04_03_travel.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "dfafceaa63c08c97f57f10cd85a580eb86a49e2472e6e07f971f8307058e2dec",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/04_03_travel.png"
     },
     {
       "id": "sill_sticker_cooking",
@@ -246,9 +288,11 @@
       "file": "04_04_cooking.png",
       "usage": "做饭、料理",
       "repo_path": "stickers/04_04_cooking.png",
-      "sha256": "ab5758abdffa63728f7c6a816b7264e96ddcac66fad8ec88741c222c59078fdf",
+      "sha256": "756011612bdc3b41557f435690b662c5bb3257c70859b0a1da094ffba635d16b",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/04_04_cooking.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "ab5758abdffa63728f7c6a816b7264e96ddcac66fad8ec88741c222c59078fdf",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/04_04_cooking.png"
     },
     {
       "id": "sill_sticker_gloomy_tired",
@@ -257,9 +301,11 @@
       "file": "04_05_gloomy_tired.png",
       "usage": "疲惫、无奈",
       "repo_path": "stickers/04_05_gloomy_tired.png",
-      "sha256": "8a195ad5e1b4d472983bbe938cd9dcef2a19297814c37f0c7f28afebe27fbd7d",
+      "sha256": "32a30593db486c5e439ff62a8495bf85ee63c83535eb7035616d670ed4cfac96",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/04_05_gloomy_tired.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "8a195ad5e1b4d472983bbe938cd9dcef2a19297814c37f0c7f28afebe27fbd7d",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/04_05_gloomy_tired.png"
     },
     {
       "id": "sill_sticker_sparkling_excited",
@@ -268,11 +314,18 @@
       "file": "04_06_sparkling_excited.png",
       "usage": "期待、惊喜",
       "repo_path": "stickers/04_06_sparkling_excited.png",
-      "sha256": "68c3f8aecd631a7f94521526512d916ca06bfe7b183f394105ad099b49ecc5d0",
+      "sha256": "4af368088c003f2034c4dd2be20b1a23570d628a8c35bd9dd4c0d305a2e47f4c",
       "url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/main/stickers/04_06_sparkling_excited.png",
-      "status": "published"
+      "status": "published",
+      "previous_sha256": "68c3f8aecd631a7f94521526512d916ca06bfe7b183f394105ad099b49ecc5d0",
+      "verified_url": "https://raw.githubusercontent.com/ww20020626-commits/sill-avatar-assets/9bcc8f1c2a651343051dd364b1a832e9d3971001/stickers/04_06_sparkling_excited.png"
     }
   ],
-  "verified_at": "2026-12-06T08:19:57.490526+00:00",
-  "image_commit": "f4ce81e72a14d073bb51b584856ff8a6a30d6796"
+  "display_width_px": 120,
+  "previous_version": "1.0",
+  "notes": "原生透明通道新版；纯表情和符号。保留原ID及路径，19改为抱抱。",
+  "verification_ref": "9bcc8f1c2a651343051dd364b1a832e9d3971001",
+  "verified_at": "2026-12-06T09:04:06.794478+00:00",
+  "image_commit": "9bcc8f1c2a651343051dd364b1a832e9d3971001",
+  "rollback_commit": "364741382b6070499e263882c43a9a7226f79315"
 }
